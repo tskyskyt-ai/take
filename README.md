@@ -146,3 +146,9 @@ system=[{
 3. `business_ideas.py` のどれか1つの関数を試す
 4. 特定の業種・ユースケースに特化してプロンプトを調整
 5. Webフロントエンド (Streamlit/Flask) と組み合わせてサービス化
+
+---
+
+## もっと学びたい人へ
+
+AIの実践的な知識を深めるための書籍・記事は [LEARNING_RESOURCES.md](./LEARNING_RESOURCES.md) にまとめています。
